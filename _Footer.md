@@ -1,0 +1,1 @@
+![](https://github.com/yiouna/FGO-Automated-combat/blob/main/images/system/fgo-lv.png)
